@@ -1,0 +1,69 @@
+import 'package:equatable/equatable.dart';
+import 'package:gym_orbit_admin/shared/models/user_model.dart';
+
+abstract class AuthState extends Equatable {
+  const AuthState();
+
+  @override
+  List<Object?> get props => [];
+}
+
+class AuthInitial extends AuthState {}
+
+class AuthLoading extends AuthState {}
+
+class Authenticated extends AuthState {
+  final UserModel user;
+
+  const Authenticated({required this.user});
+
+  @override
+  List<Object> get props => [user];
+}
+
+class Unauthenticated extends AuthState {}
+
+class AuthError extends AuthState {
+  final String message;
+
+  const AuthError({required this.message});
+
+  @override
+  List<Object> get props => [message];
+}
+
+class PasswordResetSent extends AuthState {
+  final String email;
+
+  const PasswordResetSent({required this.email});
+
+  @override
+  List<Object> get props => [email];
+}
+
+class ProfileUpdated extends AuthState {
+  final UserModel user;
+
+  const ProfileUpdated({required this.user});
+
+  @override
+  List<Object> get props => [user];
+}
+
+class FirstTimeLogin extends AuthState {
+  final UserModel user;
+
+  const FirstTimeLogin({required this.user});
+
+  @override
+  List<Object> get props => [user];
+}
+
+class OnboardingCompleted extends AuthState {
+  final UserModel user;
+
+  const OnboardingCompleted({required this.user});
+
+  @override
+  List<Object> get props => [user];
+}

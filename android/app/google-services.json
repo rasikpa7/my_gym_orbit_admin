@@ -1,0 +1,90 @@
+{
+  "project_info": {
+    "project_number": "281058522513",
+    "project_id": "mygymorbit",
+    "storage_bucket": "mygymorbit.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:281058522513:android:1fae409a01187c9fd01630",
+        "android_client_info": {
+          "package_name": "com.example.my_gym_orbit"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "281058522513-6mc7t9qlqh427vot5re7asvflulaiq6c.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.my_gym_orbit",
+            "certificate_hash": "0df364e3ded397223b360c4a15fb58cffb941ae8"
+          }
+        },
+        {
+          "client_id": "281058522513-ql3bot4f39r1of1l1ptdoqu8gt5frk58.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAvtaS-r3tAnLpepLjwBQDYHLWgE9NttxQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "281058522513-ql3bot4f39r1of1l1ptdoqu8gt5frk58.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "281058522513-onhmmtnffq689tm669ebbpja6rd11m96.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.myGymOrbit"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:281058522513:android:4451aecb337f14bdd01630",
+        "android_client_info": {
+          "package_name": "com.gymorbit.admin"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "281058522513-ql3bot4f39r1of1l1ptdoqu8gt5frk58.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAvtaS-r3tAnLpepLjwBQDYHLWgE9NttxQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "281058522513-ql3bot4f39r1of1l1ptdoqu8gt5frk58.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "281058522513-onhmmtnffq689tm669ebbpja6rd11m96.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.myGymOrbit"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
